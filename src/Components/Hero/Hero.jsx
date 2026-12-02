@@ -1,1 +1,80 @@
-aW1wb3J0IFJlYWN0LCB7IHVzZUVmZmVjdCwgdXNlU3RhdGUgfSBmcm9tICJyZWFjdCI7CmltcG9ydCBNb2RhbFZpZGVvIGZyb20gInJlYWN0LW1vZGFsLXZpZGVvIjsKaW1wb3J0IHsgaGVybyB9IGZyb20gIi4uLy4uL2NvbnN0YW50cy9pbWdzIjsKaW1wb3J0ICIuL2hvbWUuY3NzIjsKaW1wb3J0IFR5cGV3cml0ZXIgZnJvbSAidHlwZXdyaXRlci1lZmZlY3QiOwppbXBvcnQgeyBtb3Rpb24gfSBmcm9tICJmcmFtZXItbW90aW9uIjsKCmNvbnN0IEhlcm8gPSAoKSA9PiB7CiAgY29uc3QgW2lzVmlkZW9PcGVuLCBzZXRWaWRlb09wZW5dID0gdXNlU3RhdGUoZmFsc2UpOwogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBkb2N1bWVudC5kb2N1bWVudEVsZW1lbnQuc2Nyb2xsVG9wID0gMDsKICB9LCBbXSk7CiAgcmV0dXJuICgKICAgIDxzZWN0aW9uIGlkPSJob21lIiBjbGFzc05hbWU9ImhvbWVfYmciPgogICAgICA8ZGl2IGNsYXNzTmFtZT0iY29udGFpbmVyIj4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0icm93Ij4KICAgICAgICAgIDxtb3Rpb24uZGl2CiAgICAgICAgICAgIHdoaWxlSW5WaWV3PXt7IG9wYWNpdHk6IFswLCAxXSwgeTogWzUwLCAwXSB9fQogICAgICAgICAgICBjbGFzc05hbWU9ImNvbC1sZy03IGNvbC1zbS0xMiBjb2wteHMtMTIgbm8tcGFkZGluZyIKICAgICAgICAgID4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImFib3V0X21lX2NvbnRlbnQiPgogICAgICAgICAgICAgIDxoMT4KICAgICAgICAgICAgICAgIEhlbGxvISA8YnIgLz4gVGhpcyBpcyBLZWVzIDxiciAvPnsiICJ9CiAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InJvdGF0ZSI+CiAgICAgICAgICAgICAgICAgIDxUeXBld3JpdGVyCiAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPSJoZWxsbyIKICAgICAgICAgICAgICAgICAgICBvbkluaXQ9eyh0eXBld3JpdGVyKSA9PiB7CiAgICAgICAgICAgICAgICAgICAgICB0eXBld3JpdGVyCiAgICAgICAgICAgICAgICAgICAgICAgIC50eXBlU3RyaW5nKCJDb25zdWx0YW50IikKICAgICAgICAgICAgICAgICAgICAgICAgLnBhdXNlRm9yKDIwMDApCiAgICAgICAgICAgICAgICAgICAgICAgIC5kZWxldGVBbGwoKQogICAgICAgICAgICAgICAgICAgICAgICAudHlwZVN0cmluZygiU0FQIEVBTSIpCiAgICAgICAgICAgICAgICAgICAgICAgIC5wYXVzZUZvcigyMDAwKQogICAgICAgICAgICAgICAgICAgICAgICAuZGVsZXRlQWxsKCkKICAgICAgICAgICAgICAgICAgICAgICAgLnR5cGVTdHJpbmcoIlNBUCBGU00iKQogICAgICAgICAgICAgICAgICAgICAgICAucGF1c2VGb3IoMjAwMCkKICAgICAgICAgICAgICAgICAgICAgICAgLnN0YXJ0KCk7CiAgICAgICAgICAgICAgICAgICAgfX0KICAgICAgICAgICAgICAgICAgICBvcHRpb25zPXt7CiAgICAgICAgICAgICAgICAgICAgICBsb29wOiB0cnVlLAogICAgICAgICAgICAgICAgICAgIH19CiAgICAgICAgICAgICAgICAgIC8+CiAgICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgICAgPC9oMT4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJob21lX2J0biI+CiAgICAgICAgICAgICAgPGEgaHJlZj0iI2NvbnRhY3QiIGNsYXNzTmFtZT0iaG9tZV9vbmUiPgogICAgICAgICAgICAgICAgRG93bmxvYWQgQ1YgPGkgY2xhc3NOYW1lPSJmYSBmYS1kb3dubG9hZCI+PC9pPgogICAgICAgICAgICAgIDwvYT4KICAgICAgICAgICAgICA8TW9kYWxWaWRlbwogICAgICAgICAgICAgICAgY2hhbm5lbD0ieW91dHViZSIKICAgICAgICAgICAgICAgIGlzT3Blbj17aXNWaWRlb09wZW59CiAgICAgICAgICAgICAgICB2aWRlb0lkPSJSWHZfdUlONmUtWSIKICAgICAgICAgICAgICAgIG9uQ2xvc2U9eygpID0+IHNldFZpZGVvT3BlbihmYWxzZSl9CiAgICAgICAgICAgICAgLz4KICAgICAgICAgICAgICA8YQogICAgICAgICAgICAgICAgaHJlZj0iI3ZpZGVvIgogICAgICAgICAgICAgICAgY2xhc3NOYW1lPSJ2aWRlby1wbGF5IgogICAgICAgICAgICAgICAgb25DbGljaz17KCkgPT4gc2V0VmlkZW9PcGVuKHRydWUpfQogICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgIDxpIGNsYXNzTmFtZT0iZmEgZmEtcGxheSI+PC9pPnsiICJ9CiAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InZpZGVvLXRpdGxlIj5WaWRlbyBUb3VyPC9zcGFuPgogICAgICAgICAgICAgIDwvYT4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8L21vdGlvbi5kaXY+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iY29sLWxnLTUgY29sLXNtLTEyIGNvbC14cy0xMiI+CiAgICAgICAgICAgIDxtb3Rpb24uZGl2CiAgICAgICAgICAgICAgd2hpbGVJblZpZXc9e3sgb3BhY2l0eTogWzAsIDFdLCB5OiBbNTAsIDBdIH19CiAgICAgICAgICAgICAgY2xhc3NOYW1lPSJwcm9maWxlX2ltZyIKICAgICAgICAgICAgPgogICAgICAgICAgICAgIDxpbWcgc3JjPXtoZXJvfSBjbGFzc05hbWU9ImltZy1mbHVpZCIgYWx0PSJwcm9maWxlX2ltYWdlIiAvPgogICAgICAgICAgICA8L21vdGlvbi5kaXY+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L2Rpdj4KICAgICAgPC9kaXY+CiAgICA8L3NlY3Rpb24+CiAgKTsKfTsKCmV4cG9ydCBkZWZhdWx0IEhlcm87Cg==
+import React, { useEffect, useState } from "react";
+import ModalVideo from "react-modal-video";
+import { hero } from "../../constants/imgs";
+import "./home.css";
+import Typewriter from "typewriter-effect";
+import { motion } from "framer-motion";
+
+const Hero = () => {
+  const [isVideoOpen, setVideoOpen] = useState(false);
+  useEffect(() => {
+    document.documentElement.scrollTop = 0;
+  }, []);
+  return (
+    <section id="home" className="home_bg">
+      <div className="container">
+        <div className="row">
+          <motion.div
+            whileInView={{ opacity: [0, 1], y: [50, 0] }}
+            className="col-lg-7 col-sm-12 col-xs-12 no-padding"
+          >
+            <div className="about_me_content">
+              <h1>
+                Hello! <br /> This is Björn <br />{" "}
+                <span className="rotate">
+                  <Typewriter
+                    className="hello"
+                    onInit={(typewriter) => {
+                      typewriter
+                        .typeString("SAP Functional Consultant")
+                        .pauseFor(2000)
+                        .deleteAll()
+                        .typeString("Enterprise Asset Management")
+                        .pauseFor(2000)
+                        .deleteAll()
+                        .typeString("Field Service Management")
+                        .pauseFor(2000)
+                        .start();
+                    }}
+                    options={{
+                      loop: true,
+                    }}
+                  />
+                </span>
+              </h1>
+            </div>
+            <div className="home_btn">
+              <a href="#contact" className="home_one">
+                Download CV <i className="fa fa-download"></i>
+              </a>
+              <ModalVideo
+                channel="youtube"
+                isOpen={isVideoOpen}
+                videoId="RXv_uIN6e-Y"
+                onClose={() => setVideoOpen(false)}
+              />
+              <a
+                href="#video"
+                className="video-play"
+                onClick={() => setVideoOpen(true)}
+              >
+                <i className="fa fa-play"></i>{" "}
+                <span className="video-title">Video Tour</span>
+              </a>
+            </div>
+          </motion.div>
+          <div className="col-lg-5 col-sm-12 col-xs-12">
+            <motion.div
+              whileInView={{ opacity: [0, 1], y: [50, 0] }}
+              className="profile_img"
+            >
+              <img src={hero} className="img-fluid" alt="profile_image" />
+            </motion.div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Hero;
